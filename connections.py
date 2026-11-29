@@ -1410,7 +1410,7 @@ def main():
 
             #'audio_file': "D:/Users/NivSU/Desktop/Eagles_-_01_-_Hotel_California_01.wav", #C:/Users/NivSU/Desktop/Eagles_-_01_-_Hotel_California_01.wav #D:\\虚拟声卡录音\\音乐\\
             #'audio_file': 'C:\\Users\\NivSU\\Music\\虚拟声卡录音\\音乐\\ぺぽよ,初音ミク - 拝啓.wav',
-            'audio_file': 'ラブリーサマーちゃん - あなたは煙草　私はシャボン (你是烟草 我是泡沫)_01.wav',
+            'audio_file': 'ラブリーサマーちゃん - あなたは煙草 私はシャボン (你是烟草 我是泡沫).wav',
             'audio_data': None,
             'loop': True
             }, 'inputs':[]},
